@@ -9,7 +9,7 @@ const predictionRouter = require("./routes/prediction");
 const likeRouter = require("./routes/like");
 const swaggerUi = require('swagger-ui-express');
 const app = express();
-
+// George was here
 // Middlewares
 app.use(express.json());
 
